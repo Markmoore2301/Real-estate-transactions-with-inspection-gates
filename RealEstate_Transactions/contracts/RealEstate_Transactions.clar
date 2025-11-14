@@ -351,7 +351,6 @@
 ;; ============================================
 ;; Cancellation Functions
 ;; ============================================
-
 (define-public (cancel-by-buyer (property-id uint))
     (let
         (
