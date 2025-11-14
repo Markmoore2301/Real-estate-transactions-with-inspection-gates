@@ -319,7 +319,6 @@
 ;; ============================================
 ;; Closing Functions
 ;; ============================================
-
 (define-public (close-sale (property-id uint))
     (let
         (
