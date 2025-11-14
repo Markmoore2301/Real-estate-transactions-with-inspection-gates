@@ -181,7 +181,6 @@
         (ok true)
     )
 )
-
 (define-public (deposit-funds (property-id uint))
     (let
         (
