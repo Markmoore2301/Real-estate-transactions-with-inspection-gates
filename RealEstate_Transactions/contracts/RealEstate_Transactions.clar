@@ -408,7 +408,6 @@
 ;; ============================================
 ;; Helper Functions
 ;; ============================================
-
 (define-private (return-earnest-to-buyer (property-id uint))
     (let
         (
