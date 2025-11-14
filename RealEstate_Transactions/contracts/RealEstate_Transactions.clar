@@ -262,7 +262,6 @@
         )
     )
 )
-
 (define-public (start-final-inspection (property-id uint))
     (let
         (
